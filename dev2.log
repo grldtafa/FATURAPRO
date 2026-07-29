@@ -1,0 +1,118 @@
+
+> faturapro@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.0 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.88.31:3000
+- Environments: .env.local
+✓ Ready in 446ms
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND pyquueeahpvihmwpmzyo.supabase.co
+      at ignore-listed frames {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'pyquueeahpvihmwpmzyo.supabase.co'
+  }
+}
+[browser] TypeError: Failed to fetch
+    at <unknown> (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:597:23)
+    at _handleRequest (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:951:24)
+    at _request (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:938:24)
+    at <unknown> (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:5309:220)
+    at async (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:667:36) (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:953:17)
+[browser] TypeError: Failed to fetch
+    at <unknown> (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:597:23)
+    at _handleRequest (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:951:24)
+    at _request (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:938:24)
+    at <unknown> (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:5309:220)
+    at async (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:667:36) (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:953:17)
+[browser] TypeError: Failed to fetch
+    at <unknown> (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:597:23)
+    at _handleRequest (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:951:24)
+    at _request (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:938:24)
+    at <unknown> (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:5309:220)
+    at async (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:667:36) (file://C:/Users/kevin/faturapro/.next/dev/static/chunks/node_modules_%40supabase_auth-js_dist_module_0.pzobh._.js:953:17)
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND pyquueeahpvihmwpmzyo.supabase.co
+      at ignore-listed frames {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'pyquueeahpvihmwpmzyo.supabase.co'
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND pyquueeahpvihmwpmzyo.supabase.co
+      at ignore-listed frames {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'pyquueeahpvihmwpmzyo.supabase.co'
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND pyquueeahpvihmwpmzyo.supabase.co
+      at ignore-listed frames {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'pyquueeahpvihmwpmzyo.supabase.co'
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND pyquueeahpvihmwpmzyo.supabase.co
+      at ignore-listed frames {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'pyquueeahpvihmwpmzyo.supabase.co'
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND pyquueeahpvihmwpmzyo.supabase.co
+      at ignore-listed frames {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'pyquueeahpvihmwpmzyo.supabase.co'
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND pyquueeahpvihmwpmzyo.supabase.co
+      at ignore-listed frames {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'pyquueeahpvihmwpmzyo.supabase.co'
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND pyquueeahpvihmwpmzyo.supabase.co
+      at ignore-listed frames {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'pyquueeahpvihmwpmzyo.supabase.co'
+  }
+}
+Error [AuthRetryableFetchError]: fetch failed
+    at ignore-listed frames {
+  __isAuthError: true,
+  status: 0,
+  code: undefined
+}
+Error [AuthRetryableFetchError]: fetch failed
+    at ignore-listed frames {
+  __isAuthError: true,
+  status: 0,
+  code: undefined
+}
+ GET /login 404 in 26.0s (next.js: 66ms, proxy.ts: 25.8s, application-code: 107ms)
+✓ Compiled in 71ms
+ GET /login 404 in 106ms (next.js: 28ms, proxy.ts: 39ms, application-code: 40ms)
+ GET /login 404 in 84ms (next.js: 11ms, proxy.ts: 6ms, application-code: 67ms)
+ GET /login 404 in 98ms (next.js: 27ms, proxy.ts: 4ms, application-code: 66ms)
+[?25h

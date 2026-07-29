@@ -1,0 +1,551 @@
+
+> faturapro@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.0 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.88.31:3000
+- Environments: .env.local
+✓ Ready in 380ms
+
+ GET /login 404 in 387ms (next.js: 92ms, proxy.ts: 164ms, application-code: 131ms)
+ GET / 307 in 80ms (next.js: 33ms, proxy.ts: 7ms, application-code: 41ms)
+ GET /dashboard 200 in 212ms (next.js: 26ms, proxy.ts: 4ms, application-code: 182ms)
+ GET /invoices 200 in 40ms (next.js: 20ms, proxy.ts: 4ms, application-code: 16ms)
+ GET /quotes 200 in 40ms (next.js: 19ms, proxy.ts: 4ms, application-code: 17ms)
+ GET /invoices 200 in 20ms (next.js: 3ms, proxy.ts: 4ms, application-code: 14ms)
+ GET /quotes 200 in 18ms (next.js: 3ms, proxy.ts: 4ms, application-code: 12ms)
+ GET /clients 200 in 38ms (next.js: 22ms, proxy.ts: 3ms, application-code: 13ms)
+ GET /invoices 200 in 18ms (next.js: 3ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /invoices/new 200 in 42ms (next.js: 21ms, proxy.ts: 5ms, application-code: 16ms)
+ GET /clients 200 in 18ms (next.js: 3ms, proxy.ts: 3ms, application-code: 12ms)
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+ GET /invoices 200 in 23ms (next.js: 3ms, proxy.ts: 4ms, application-code: 16ms)
+ GET /invoices/new 200 in 19ms (next.js: 3ms, proxy.ts: 3ms, application-code: 13ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe 200 in 391ms (next.js: 371ms, proxy.ts: 3ms, application-code: 17ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe 200 in 32ms (next.js: 10ms, proxy.ts: 4ms, application-code: 19ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 389ms (next.js: 348ms, proxy.ts: 3ms, application-code: 38ms)
+[browser] In HTML, <html> cannot be a child of <body>.
+This will cause a hydration error.
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:"...", ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/invoices/..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="fr">
+>                         <body className="inter_5972bc34-module__OU16Qa__className">
+                            ...
+                              <SegmentViewNode type="page" pagePath="invoices/[...">
+                                <SegmentTrieNode>
+                                <ClientPageRoot Component={function InvoicePrintPage} serverProvidedParams={{...}}>
+                                  <InvoicePrintPage params={Promise} searchParams={Promise}>
+>                                   <html lang="fr">
+                  ...
+ 
+[browser] <body> cannot contain a nested <html>.
+See this log for the ancestor stack trace. 
+[browser] You are mounting a new html component when a previous one has not first unmounted. It is an error to render more than one html component at a time and attributes and children of these components will likely fail in unpredictable ways. Please only render a single instance of <html> and if you need to mount a new one, ensure any previous ones have unmounted first. 
+[browser] You are mounting a new body component when a previous one has not first unmounted. It is an error to render more than one body component at a time and attributes and children of these components will likely fail in unpredictable ways. Please only render a single instance of <body> and if you need to mount a new one, ensure any previous ones have unmounted first. 
+ GET /dashboard 200 in 18ms (next.js: 3ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /settings/profile 200 in 40ms (next.js: 22ms, proxy.ts: 3ms, application-code: 15ms)
+ GET /dashboard 200 in 17ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /invoices 200 in 17ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe 200 in 27ms (next.js: 10ms, proxy.ts: 3ms, application-code: 14ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 39ms (next.js: 8ms, proxy.ts: 3ms, application-code: 28ms)
+[browser] In HTML, <html> cannot be a child of <body>.
+This will cause a hydration error.
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:"...", ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/invoices/..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="fr">
+>                         <body className="inter_5972bc34-module__OU16Qa__className">
+                            ...
+                              <SegmentViewNode type="page" pagePath="invoices/[...">
+                                <SegmentTrieNode>
+                                <ClientPageRoot Component={function InvoicePrintPage} serverProvidedParams={{...}}>
+                                  <InvoicePrintPage params={Promise} searchParams={Promise}>
+>                                   <html lang="fr">
+                  ...
+ 
+[browser] <body> cannot contain a nested <html>.
+See this log for the ancestor stack trace. 
+[browser] You are mounting a new html component when a previous one has not first unmounted. It is an error to render more than one html component at a time and attributes and children of these components will likely fail in unpredictable ways. Please only render a single instance of <html> and if you need to mount a new one, ensure any previous ones have unmounted first. 
+[browser] You are mounting a new body component when a previous one has not first unmounted. It is an error to render more than one body component at a time and attributes and children of these components will likely fail in unpredictable ways. Please only render a single instance of <body> and if you need to mount a new one, ensure any previous ones have unmounted first. 
+ GET /clients 200 in 18ms (next.js: 3ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /settings/profile 200 in 19ms (next.js: 2ms, proxy.ts: 3ms, application-code: 13ms)
+ GET /settings/templates 200 in 56ms (next.js: 23ms, proxy.ts: 3ms, application-code: 30ms)
+ GET /invoices 200 in 18ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe 200 in 27ms (next.js: 10ms, proxy.ts: 3ms, application-code: 14ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/edit 200 in 364ms (next.js: 344ms, proxy.ts: 3ms, application-code: 16ms)
+ GET /settings/templates 200 in 26ms (next.js: 2ms, proxy.ts: 3ms, application-code: 20ms)
+ GET /products 200 in 37ms (next.js: 21ms, proxy.ts: 3ms, application-code: 13ms)
+ GET /clients 200 in 18ms (next.js: 2ms, proxy.ts: 3ms, application-code: 13ms)
+ GET /products 200 in 18ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /quotes 200 in 17ms (next.js: 2ms, proxy.ts: 3ms, application-code: 11ms)
+ GET /invoices 200 in 16ms (next.js: 2ms, proxy.ts: 3ms, application-code: 11ms)
+ GET /dashboard 200 in 18ms (next.js: 3ms, proxy.ts: 3ms, application-code: 12ms)
+✓ Compiled in 684ms
+✓ Compiled in 57ms
+ GET /invoices/new 200 in 82ms (next.js: 3ms, proxy.ts: 5ms, application-code: 74ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622 200 in 28ms (next.js: 10ms, proxy.ts: 3ms, application-code: 14ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622 200 in 26ms (next.js: 4ms, proxy.ts: 3ms, application-code: 18ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 41ms (next.js: 9ms, proxy.ts: 3ms, application-code: 29ms)
+[browser] In HTML, <html> cannot be a child of <body>.
+This will cause a hydration error.
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:"...", ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/invoices/..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="fr">
+>                         <body className="inter_5972bc34-module__OU16Qa__className">
+                            ...
+                              <SegmentViewNode type="page" pagePath="invoices/[...">
+                                <SegmentTrieNode>
+                                <ClientPageRoot Component={function InvoicePrintPage} serverProvidedParams={{...}}>
+                                  <InvoicePrintPage params={Promise} searchParams={Promise}>
+>                                   <html lang="fr">
+                  ...
+ 
+[browser] <body> cannot contain a nested <html>.
+See this log for the ancestor stack trace. 
+[browser] You are mounting a new html component when a previous one has not first unmounted. It is an error to render more than one html component at a time and attributes and children of these components will likely fail in unpredictable ways. Please only render a single instance of <html> and if you need to mount a new one, ensure any previous ones have unmounted first. 
+[browser] You are mounting a new body component when a previous one has not first unmounted. It is an error to render more than one body component at a time and attributes and children of these components will likely fail in unpredictable ways. Please only render a single instance of <body> and if you need to mount a new one, ensure any previous ones have unmounted first. 
+✓ Compiled in 198ms
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622 200 in 508ms (next.js: 174ms, proxy.ts: 58ms, application-code: 276ms)
+ GET /dashboard 200 in 512ms (next.js: 67ms, proxy.ts: 59ms, application-code: 387ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 515ms (next.js: 213ms, proxy.ts: 59ms, application-code: 243ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 515ms (next.js: 232ms, proxy.ts: 58ms, application-code: 224ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622 200 in 527ms (next.js: 248ms, proxy.ts: 55ms, application-code: 223ms)
+ GET /dashboard 200 in 380ms (next.js: 95ms, proxy.ts: 150ms, application-code: 136ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 74ms (next.js: 13ms, proxy.ts: 11ms, application-code: 49ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 89ms (next.js: 27ms, proxy.ts: 10ms, application-code: 51ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 74ms (next.js: 13ms, proxy.ts: 8ms, application-code: 54ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 99ms (next.js: 31ms, proxy.ts: 7ms, application-code: 61ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 133ms (next.js: 20ms, proxy.ts: 8ms, application-code: 105ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 129ms (next.js: 39ms, proxy.ts: 7ms, application-code: 83ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 105ms (next.js: 16ms, proxy.ts: 27ms, application-code: 62ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 117ms (next.js: 34ms, proxy.ts: 9ms, application-code: 75ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 124ms (next.js: 31ms, proxy.ts: 11ms, application-code: 81ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 125ms (next.js: 15ms, proxy.ts: 11ms, application-code: 99ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 142ms (next.js: 48ms, proxy.ts: 10ms, application-code: 84ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 140ms (next.js: 63ms, proxy.ts: 9ms, application-code: 68ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 114ms (next.js: 9ms, proxy.ts: 40ms, application-code: 64ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 112ms (next.js: 29ms, proxy.ts: 6ms, application-code: 78ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 291ms (next.js: 14ms, proxy.ts: 14ms, application-code: 262ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 290ms (next.js: 32ms, proxy.ts: 14ms, application-code: 244ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 289ms (next.js: 48ms, proxy.ts: 12ms, application-code: 229ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 285ms (next.js: 62ms, proxy.ts: 9ms, application-code: 213ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 253ms (next.js: 176ms, proxy.ts: 37ms, application-code: 40ms)
+ GET /invoices 200 in 221ms (next.js: 56ms, proxy.ts: 8ms, application-code: 157ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 106ms (next.js: 16ms, proxy.ts: 8ms, application-code: 82ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 105ms (next.js: 33ms, proxy.ts: 8ms, application-code: 64ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 138ms (next.js: 50ms, proxy.ts: 7ms, application-code: 81ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 139ms (next.js: 66ms, proxy.ts: 6ms, application-code: 66ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 104ms (next.js: 25ms, proxy.ts: 25ms, application-code: 53ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 119ms (next.js: 43ms, proxy.ts: 7ms, application-code: 70ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 126ms (next.js: 16ms, proxy.ts: 7ms, application-code: 103ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 126ms (next.js: 31ms, proxy.ts: 7ms, application-code: 88ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 144ms (next.js: 49ms, proxy.ts: 7ms, application-code: 88ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 141ms (next.js: 63ms, proxy.ts: 7ms, application-code: 72ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 110ms (next.js: 34ms, proxy.ts: 23ms, application-code: 53ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 150ms (next.js: 51ms, proxy.ts: 6ms, application-code: 92ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 122ms (next.js: 15ms, proxy.ts: 23ms, application-code: 84ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 138ms (next.js: 32ms, proxy.ts: 23ms, application-code: 83ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 122ms (next.js: 52ms, proxy.ts: 7ms, application-code: 63ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 139ms (next.js: 67ms, proxy.ts: 6ms, application-code: 65ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 122ms (next.js: 27ms, proxy.ts: 44ms, application-code: 51ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 131ms (next.js: 28ms, proxy.ts: 21ms, application-code: 83ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 99ms (next.js: 12ms, proxy.ts: 24ms, application-code: 62ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 98ms (next.js: 29ms, proxy.ts: 23ms, application-code: 46ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 82ms (next.js: 43ms, proxy.ts: 7ms, application-code: 32ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 45ms (next.js: 13ms, proxy.ts: 5ms, application-code: 27ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 55ms (next.js: 9ms, proxy.ts: 5ms, application-code: 41ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 43ms (next.js: 9ms, proxy.ts: 7ms, application-code: 27ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 42ms (next.js: 6ms, proxy.ts: 5ms, application-code: 31ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 40ms (next.js: 6ms, proxy.ts: 4ms, application-code: 29ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 38ms (next.js: 6ms, proxy.ts: 9ms, application-code: 23ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 50ms (next.js: 15ms, proxy.ts: 3ms, application-code: 32ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 34ms (next.js: 7ms, proxy.ts: 5ms, application-code: 23ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 28ms (next.js: 5ms, proxy.ts: 3ms, application-code: 20ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 28ms (next.js: 5ms, proxy.ts: 3ms, application-code: 20ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 27ms (next.js: 4ms, proxy.ts: 3ms, application-code: 20ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 24ms (next.js: 4ms, proxy.ts: 3ms, application-code: 17ms)
+ GET /quotes 200 in 84ms (next.js: 53ms, proxy.ts: 3ms, application-code: 28ms)
+ GET /clients 200 in 73ms (next.js: 51ms, proxy.ts: 3ms, application-code: 20ms)
+ GET /settings/profile 200 in 75ms (next.js: 51ms, proxy.ts: 3ms, application-code: 21ms)
+ GET /clients 200 in 18ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+✓ Compiled in 44ms
+ GET /clients 200 in 113ms (next.js: 6ms, proxy.ts: 9ms, application-code: 98ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 121ms (next.js: 40ms, proxy.ts: 10ms, application-code: 71ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 120ms (next.js: 55ms, proxy.ts: 10ms, application-code: 54ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622 200 in 119ms (next.js: 76ms, proxy.ts: 9ms, application-code: 33ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 37ms (next.js: 9ms, proxy.ts: 5ms, application-code: 22ms)
+ GET /clients 200 in 119ms (next.js: 2ms, proxy.ts: 3ms, application-code: 114ms)
+[browser] ./app/(dashboard)/dashboard/page.tsx:10:1
+'import', and 'export' cannot be used outside of module code
+   8 | const _unused = () => {
+   9 | 'use client'
+> 10 | import { useEffect, useState } from 'react'
+     | ^^^^^^
+  11 | import RecentInvoices from '@/components/dashboard/RecentInvoices'
+  12 | import { formatDate } from '@/lib/utils/formatters'
+  13 | import { getInvoicesWithClient } from '@/lib/storage'
+
+Parsing ecmascript source code failed 
+ GET /clients 500 in 295ms (next.js: 127ms, proxy.ts: 46ms, application-code: 122ms)
+[browser] ./app/(dashboard)/dashboard/page.tsx:10:1
+'import', and 'export' cannot be used outside of module code
+   8 | const _unused = () => {
+   9 | 'use client'
+> 10 | import { useEffect, useState } from 'react'
+     | ^^^^^^
+  11 | import RecentInvoices from '@/components/dashboard/RecentInvoices'
+  12 | import { formatDate } from '@/lib/utils/formatters'
+  13 | import { getInvoicesWithClient } from '@/lib/storage'
+
+Parsing ecmascript source code failed 
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 500 in 328ms (next.js: 256ms, proxy.ts: 44ms, application-code: 28ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 500 in 327ms (next.js: 262ms, proxy.ts: 44ms, application-code: 21ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622 500 in 327ms (next.js: 267ms, proxy.ts: 45ms, application-code: 15ms)
+[browser] ./app/(dashboard)/dashboard/page.tsx:10:1
+'import', and 'export' cannot be used outside of module code
+   8 | const _unused = () => {
+   9 | 'use client'
+> 10 | import { useEffect, useState } from 'react'
+     | ^^^^^^
+  11 | import RecentInvoices from '@/components/dashboard/RecentInvoices'
+  12 | import { formatDate } from '@/lib/utils/formatters'
+  13 | import { getInvoicesWithClient } from '@/lib/storage'
+
+Parsing ecmascript source code failed 
+ GET /clients 500 in 48ms (next.js: 25ms, proxy.ts: 12ms, application-code: 11ms)
+ GET /clients 500 in 45ms (next.js: 28ms, proxy.ts: 12ms, application-code: 6ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 500 in 76ms (next.js: 44ms, proxy.ts: 13ms, application-code: 19ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 500 in 73ms (next.js: 47ms, proxy.ts: 11ms, application-code: 14ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622 500 in 72ms (next.js: 51ms, proxy.ts: 11ms, application-code: 10ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 500 in 79ms (next.js: 54ms, proxy.ts: 14ms, application-code: 11ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 500 in 84ms (next.js: 49ms, proxy.ts: 24ms, application-code: 11ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622 500 in 81ms (next.js: 52ms, proxy.ts: 23ms, application-code: 5ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 500 in 62ms (proxy.ts: 17ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622 500 in 68ms (proxy.ts: 17ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 500 in 57ms (next.js: 22ms, proxy.ts: 26ms, application-code: 9ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 500 in 49ms (next.js: 24ms, proxy.ts: 21ms, application-code: 4ms)
+[browser] Uncaught Error: ./app/(dashboard)/dashboard/page.tsx:10:1
+'import', and 'export' cannot be used outside of module code
+   8 | const _unused = () => {
+   9 | 'use client'
+> 10 | import { useEffect, useState } from 'react'
+     | ^^^^^^
+  11 | import RecentInvoices from '@/components/dashboard/RecentInvoices'
+  12 | import { formatDate } from '@/lib/utils/formatters'
+  13 | import { getInvoicesWithClient } from '@/lib/storage'
+
+Parsing ecmascript source code failed
+
+
+    at <unknown> (Error: ./app/(dashboard)/dashboard/page.tsx:10:1)
+    at <unknown> (Error: (./app/(dashboard)/dashboard/page.tsx:10:1)
+[browser] ./app/(dashboard)/dashboard/page.tsx:10:1
+'import', and 'export' cannot be used outside of module code
+   8 | const _unused = () => {
+   9 | 'use client'
+> 10 | import { useEffect, useState } from 'react'
+     | ^^^^^^
+  11 | import RecentInvoices from '@/components/dashboard/RecentInvoices'
+  12 | import { formatDate } from '@/lib/utils/formatters'
+  13 | import { getInvoicesWithClient } from '@/lib/storage'
+
+Parsing ecmascript source code failed 
+[browser] Uncaught Error: ./app/(dashboard)/dashboard/page.tsx:10:1
+'import', and 'export' cannot be used outside of module code
+   8 | const _unused = () => {
+   9 | 'use client'
+> 10 | import { useEffect, useState } from 'react'
+     | ^^^^^^
+  11 | import RecentInvoices from '@/components/dashboard/RecentInvoices'
+  12 | import { formatDate } from '@/lib/utils/formatters'
+  13 | import { getInvoicesWithClient } from '@/lib/storage'
+
+Parsing ecmascript source code failed
+
+
+    at <unknown> (Error: ./app/(dashboard)/dashboard/page.tsx:10:1)
+    at <unknown> (Error: (./app/(dashboard)/dashboard/page.tsx:10:1)
+[browser] Uncaught Error: ./app/(dashboard)/dashboard/page.tsx:10:1
+'import', and 'export' cannot be used outside of module code
+   8 | const _unused = () => {
+   9 | 'use client'
+> 10 | import { useEffect, useState } from 'react'
+     | ^^^^^^
+  11 | import RecentInvoices from '@/components/dashboard/RecentInvoices'
+  12 | import { formatDate } from '@/lib/utils/formatters'
+  13 | import { getInvoicesWithClient } from '@/lib/storage'
+
+Parsing ecmascript source code failed
+
+
+    at <unknown> (Error: ./app/(dashboard)/dashboard/page.tsx:10:1)
+    at <unknown> (Error: (./app/(dashboard)/dashboard/page.tsx:10:1)
+[browser] ./app/(dashboard)/dashboard/page.tsx:10:1
+'import', and 'export' cannot be used outside of module code
+   8 | const _unused = () => {
+   9 | 'use client'
+> 10 | import { useEffect, useState } from 'react'
+     | ^^^^^^
+  11 | import RecentInvoices from '@/components/dashboard/RecentInvoices'
+  12 | import { formatDate } from '@/lib/utils/formatters'
+  13 | import { getInvoicesWithClient } from '@/lib/storage'
+
+Parsing ecmascript source code failed 
+[browser] Uncaught Error: ./app/(dashboard)/dashboard/page.tsx:10:1
+'import', and 'export' cannot be used outside of module code
+   8 | const _unused = () => {
+   9 | 'use client'
+> 10 | import { useEffect, useState } from 'react'
+     | ^^^^^^
+  11 | import RecentInvoices from '@/components/dashboard/RecentInvoices'
+  12 | import { formatDate } from '@/lib/utils/formatters'
+  13 | import { getInvoicesWithClient } from '@/lib/storage'
+
+Parsing ecmascript source code failed
+
+
+    at <unknown> (Error: ./app/(dashboard)/dashboard/page.tsx:10:1)
+    at <unknown> (Error: (./app/(dashboard)/dashboard/page.tsx:10:1)
+[browser] Uncaught Error: ./app/(dashboard)/dashboard/page.tsx:10:1
+'import', and 'export' cannot be used outside of module code
+   8 | const _unused = () => {
+   9 | 'use client'
+> 10 | import { useEffect, useState } from 'react'
+     | ^^^^^^
+  11 | import RecentInvoices from '@/components/dashboard/RecentInvoices'
+  12 | import { formatDate } from '@/lib/utils/formatters'
+  13 | import { getInvoicesWithClient } from '@/lib/storage'
+
+Parsing ecmascript source code failed
+
+
+    at <unknown> (Error: ./app/(dashboard)/dashboard/page.tsx:10:1)
+    at <unknown> (Error: (./app/(dashboard)/dashboard/page.tsx:10:1)
+[browser] ./app/(dashboard)/dashboard/page.tsx:10:1
+'import', and 'export' cannot be used outside of module code
+   8 | const _unused = () => {
+   9 | 'use client'
+> 10 | import { useEffect, useState } from 'react'
+     | ^^^^^^
+  11 | import RecentInvoices from '@/components/dashboard/RecentInvoices'
+  12 | import { formatDate } from '@/lib/utils/formatters'
+  13 | import { getInvoicesWithClient } from '@/lib/storage'
+
+Parsing ecmascript source code failed 
+✓ Compiled in 66ms
+ GET /clients 200 in 344ms (next.js: 49ms, proxy.ts: 14ms, application-code: 282ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622/print 200 in 346ms (next.js: 177ms, proxy.ts: 14ms, application-code: 156ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 346ms (next.js: 197ms, proxy.ts: 14ms, application-code: 135ms)
+ GET /invoices/517f91e3-9fd5-4ab9-819c-975923d8a622 200 in 379ms (next.js: 242ms, proxy.ts: 15ms, application-code: 123ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/print 200 in 60ms (next.js: 9ms, proxy.ts: 6ms, application-code: 45ms)
+ GET /clients 200 in 44ms (next.js: 3ms, proxy.ts: 4ms, application-code: 38ms)
+✓ Compiled in 31ms
+ GET /clients 200 in 164ms (next.js: 57ms, proxy.ts: 4ms, application-code: 102ms)
+ GET /settings/profile 200 in 78ms (next.js: 54ms, proxy.ts: 4ms, application-code: 21ms)
+ GET /clients 200 in 19ms (next.js: 2ms, proxy.ts: 5ms, application-code: 12ms)
+ GET /quotes 200 in 78ms (next.js: 52ms, proxy.ts: 3ms, application-code: 23ms)
+ GET /invoices 200 in 76ms (next.js: 52ms, proxy.ts: 3ms, application-code: 20ms)
+ GET /clients 200 in 18ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /settings/profile 200 in 18ms (next.js: 2ms, proxy.ts: 3ms, application-code: 13ms)
+ GET /invoices 200 in 17ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /settings/profile 200 in 18ms (next.js: 2ms, proxy.ts: 3ms, application-code: 13ms)
+ GET /invoices 200 in 17ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /clients 200 in 17ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /settings/profile 200 in 21ms (next.js: 2ms, proxy.ts: 3ms, application-code: 16ms)
+ GET /settings/profile 200 in 20ms (next.js: 3ms, proxy.ts: 4ms, application-code: 14ms)
+ GET /clients 200 in 17ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /quotes 200 in 18ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /clients 200 in 17ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /settings/profile 200 in 21ms (next.js: 2ms, proxy.ts: 3ms, application-code: 15ms)
+ GET /clients 200 in 17ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /settings/profile 200 in 18ms (next.js: 3ms, proxy.ts: 3ms, application-code: 13ms)
+ GET /clients 200 in 17ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /quotes 200 in 18ms (next.js: 2ms, proxy.ts: 3ms, application-code: 13ms)
+ GET /settings/profile 200 in 18ms (next.js: 2ms, proxy.ts: 3ms, application-code: 13ms)
+ GET /clients 200 in 17ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /quotes 200 in 17ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+ GET /invoices 200 in 18ms (next.js: 2ms, proxy.ts: 3ms, application-code: 12ms)
+[browser] ./app/invoices/[id]/print/page.tsx:314:15
+Expression expected
+  312 |                 <div className="footer">{inv.footer_text}</div>
+  313 |               )}
+> 314 |             </>
+      |               ^
+  315 |           )}
+  316 |         </div>
+  317 |       </body>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./app/invoices/[id]/print/page.tsx [Client Component Browser]
+    ./app/invoices/[id]/print/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/invoices/[id]/print/page.tsx [Client Component SSR]
+    ./app/invoices/[id]/print/page.tsx [Server Component] 
+ GET /invoices 500 in 46ms (next.js: 7ms, proxy.ts: 35ms, application-code: 4ms)
+ GET /invoices 500 in 12ms (next.js: 5ms, proxy.ts: 3ms, application-code: 4ms)
+[browser] Uncaught Error: ./app/invoices/[id]/print/page.tsx:314:15
+Expression expected
+  312 |                 <div className="footer">{inv.footer_text}</div>
+  313 |               )}
+> 314 |             </>
+      |               ^
+  315 |           )}
+  316 |         </div>
+  317 |       </body>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./app/invoices/[id]/print/page.tsx [Client Component Browser]
+    ./app/invoices/[id]/print/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/invoices/[id]/print/page.tsx [Client Component SSR]
+    ./app/invoices/[id]/print/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./app/invoices/[id]/print/page.tsx:314:15)
+    at <unknown> (Error: (./app/invoices/[id]/print/page.tsx:314:15)
+[browser] ./app/invoices/[id]/print/page.tsx:314:15
+Expression expected
+  312 |                 <div className="footer">{inv.footer_text}</div>
+  313 |               )}
+> 314 |             </>
+      |               ^
+  315 |           )}
+  316 |         </div>
+  317 |       </body>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./app/invoices/[id]/print/page.tsx [Client Component Browser]
+    ./app/invoices/[id]/print/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/invoices/[id]/print/page.tsx [Client Component SSR]
+    ./app/invoices/[id]/print/page.tsx [Server Component] 
+[browser] ./app/invoices/[id]/print/page.tsx:314:15
+Expression expected
+  312 |                 <div className="footer">{inv.footer_text}</div>
+  313 |               )}
+> 314 |             </>
+      |               ^
+  315 |           )}
+  316 |         </div>
+  317 |       </body>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./app/invoices/[id]/print/page.tsx [Client Component Browser]
+    ./app/invoices/[id]/print/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/invoices/[id]/print/page.tsx [Client Component SSR]
+    ./app/invoices/[id]/print/page.tsx [Server Component] 
+✓ Compiled in 47ms
+ GET /invoices 200 in 166ms (next.js: 40ms, proxy.ts: 4ms, application-code: 122ms)
+ GET /invoices 200 in 40ms (next.js: 3ms, proxy.ts: 3ms, application-code: 34ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe 200 in 92ms (next.js: 62ms, proxy.ts: 3ms, application-code: 27ms)
+ GET /invoices/afef19d1-2988-4c2e-89e9-fafdaf2917fe/edit 200 in 89ms (next.js: 63ms, proxy.ts: 3ms, application-code: 22ms)
+ GET /settings/profile 200 in 24ms (next.js: 8ms, proxy.ts: 3ms, application-code: 14ms)
+ GET /invoices 200 in 17ms (next.js: 2ms, proxy.ts: 3ms, application-code: 11ms)
+ GET /invoices/new 200 in 78ms (next.js: 52ms, proxy.ts: 3ms, application-code: 23ms)
+ GET /invoices/cb0f14bc-2cfa-41df-b5e5-68c8acf9bb9c 200 in 26ms (next.js: 9ms, proxy.ts: 3ms, application-code: 14ms)
+ GET /invoices/cb0f14bc-2cfa-41df-b5e5-68c8acf9bb9c 200 in 25ms (next.js: 4ms, proxy.ts: 3ms, application-code: 18ms)
+ GET /invoices/cb0f14bc-2cfa-41df-b5e5-68c8acf9bb9c/print 200 in 133ms (next.js: 59ms, proxy.ts: 3ms, application-code: 71ms)
+[browser] In HTML, <html> cannot be a child of <body>.
+This will cause a hydration error.
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:"...", ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/invoices/..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="fr">
+>                         <body className="inter_5972bc34-module__OU16Qa__className">
+                            ...
+                              <SegmentViewNode type="page" pagePath="invoices/[...">
+                                <SegmentTrieNode>
+                                <ClientPageRoot Component={function InvoicePrintPage} serverProvidedParams={{...}}>
+                                  <InvoicePrintPage params={Promise} searchParams={Promise}>
+>                                   <html lang="fr">
+                  ...
+ 
+[browser] <body> cannot contain a nested <html>.
+See this log for the ancestor stack trace. 
+[browser] You are mounting a new html component when a previous one has not first unmounted. It is an error to render more than one html component at a time and attributes and children of these components will likely fail in unpredictable ways. Please only render a single instance of <html> and if you need to mount a new one, ensure any previous ones have unmounted first. 
+[browser] You are mounting a new body component when a previous one has not first unmounted. It is an error to render more than one body component at a time and attributes and children of these components will likely fail in unpredictable ways. Please only render a single instance of <body> and if you need to mount a new one, ensure any previous ones have unmounted first. 
+✓ Compiled in 32ms
+✓ Compiled in 27ms
